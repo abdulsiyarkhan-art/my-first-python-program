@@ -1,2 +1,6 @@
 # my-first-python-program
-This is my first time on github so i want to share my first code 
+print("Hello world")
+# my seocond python-program
+import pyjokes
+joke = pyjokes.get_joke()
+print(joke)    
